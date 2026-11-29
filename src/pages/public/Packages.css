@@ -1,0 +1,1407 @@
+
+/* ========================================
+   PUBLIC PACKAGES PAGE
+======================================== */
+
+.public-public-packages {
+  width: 100%;
+  min-height: 100vh;
+  background: #f9f6f1;
+  color: #6d0f26;
+  font-family: "Montserrat", sans-serif;
+}
+
+.public-packages-list {
+  padding: 65px 8% 85px;
+  background: #f9f6f1;
+}
+
+/* ========================================
+   BOOKING PROGRESS
+======================================== */
+
+.public-booking-progress {
+  max-width: 850px;
+  margin: 0 auto 45px;
+}
+
+.public-booking-progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 13px;
+  color: #6d0f26;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.public-booking-progress-info small {
+  color: #999;
+}
+
+.public-booking-progress-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.public-booking-progress-bar span {
+  height: 4px;
+  background: #e5dfd7;
+  border-radius: 5px;
+}
+
+.public-booking-progress-bar span.active {
+  background: #6d0f26;
+}
+
+.public-booking-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  color: #999;
+  font-size: 10px;
+}
+
+.public-booking-progress-labels .public-current {
+  color: #6d0f26;
+  font-weight: 600;
+}
+
+/* ========================================
+   PACKAGE SECTION HEADING
+======================================== */
+
+.public-packages-section-heading {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.public-packages-section-heading span {
+  color: #a7c7d9;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.public-packages-section-heading h2 {
+  margin: 8px 0;
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.public-packages-section-heading p {
+  color: #77716e;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   PACKAGE CARDS
+======================================== */
+
+
+/* ========================================
+   PACKAGE CARDS - MOMENT HAUS DESIGN
+======================================== */
+
+.public-packages-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+/* Outer colored card */
+
+.public-package-card {
+  --package-color: #6D0F26;
+
+  position: relative;
+  min-width: 0;
+  min-height: 350px;
+  padding: 25px 6% 0;
+  box-sizing: border-box;
+
+  background: var(--package-color);
+  border: 2px solid transparent;
+  border-radius: 34px 34px 0 0;
+
+  text-align: center;
+  cursor: pointer;
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Package color variations */
+
+.public-package-card.luxury {
+  --package-color: #6D0F26;
+}
+
+.public-package-card.signature {
+  --package-color: #A7C7D9;
+}
+
+/*.public-package-card.essential {
+  --package-color: #A7C7D9;
+}*/
+
+/* Hover and selected states */
+
+.public-package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(109, 15, 38, 0.12);
+}
+
+.public-package-card.selected {
+  border-color: var(--package-color);
+  box-shadow: 0 10px 28px rgba(109, 15, 38, 0.16);
+}
+
+.public-package-card:focus-visible {
+  outline: 3px solid #A7C7D9;
+  outline-offset: 4px;
+}
+
+/* White decorative wave */
+
+.public-package-card-wave {
+  position: absolute;
+  top: 15px;
+  left: 5%;
+  width: 90%;
+  height: 85px;
+  display: block;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* White inner panel */
+
+.public-package-card-inner {
+  position: relative;
+  z-index: 2;
+
+  min-height: 305px;
+  height: 100%;
+  box-sizing: border-box;
+
+  margin-top: 95px;
+  padding: 25px 25px 30px;
+
+  background: #FFFFFF;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Heading */
+
+.public-package-card-heading {
+  position: relative;
+  width: 100%;
+  padding: 5px 0 18px;
+  border-bottom: 1px solid #E9E2DC;
+}
+
+.public-package-card-heading h3 {
+  margin: 0;
+  color: #6D0F26;
+
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.public-package-card-sparkle {
+  position: absolute;
+  right: 0;
+  top: 4px;
+
+  color: #A7C7D9;
+  font-size: 25px;
+}
+
+.public-package-check {
+  display: inline-block;
+  margin-top: 8px;
+
+  color: #6D0F26;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Guest capacity */
+
+.public-package-guests {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+
+  margin: 23px 0 8px;
+}
+
+.public-package-guests strong {
+  color: #6D0F26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.public-package-guests span {
+  color: #6D0F26;
+  font-size: 12px;
+}
+
+/* Description */
+
+.public-package-description {
+  min-height: 20px;
+  margin: 7px 0 16px;
+
+  color: #887B7B;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Package details */
+
+.public-package-details {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  width: 100%;
+  padding: 14px 0;
+
+  border-top: 1px solid #E9E2DC;
+}
+
+.public-package-details p {
+  margin: 0;
+  color: #756B68;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.public-package-details p::before {
+  content: "✦";
+  margin-right: 7px;
+  color: #A7C7D9;
+}
+
+/* Price */
+
+.public-package-price {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 12px;
+
+  color: #6D0F26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 34px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.public-package-price span {
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+}
+
+.public-package-price small {
+  color: #887B7B;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+}
+/* ========================================
+   COMPACT PACKAGE CARDS
+======================================== */
+
+.public-packages-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1050px;
+  gap: 18px;
+}
+
+.public-package-card {
+  min-height: 285px;
+  padding: 15px 5% 0;
+  border-radius: 25px 25px 0 0;
+}
+
+.public-package-card-wave {
+  top: 15px;
+  height: 75px;
+}
+
+.public-package-card-inner {
+  min-height: 235px;
+  margin-top: 60px;
+  padding: 18px 15px 20px;
+}
+
+.public-package-card-heading {
+  padding-bottom: 12px;
+}
+
+.public-package-card-heading h3 {
+  font-size: 23px;
+}
+
+.public-package-card-sparkle {
+  font-size: 19px;
+}
+
+.public-package-guests {
+  margin: 15px 0 5px;
+}
+
+.public-package-guests strong {
+  font-size: 30px;
+}
+
+.public-package-description {
+  margin: 5px 0 10px;
+  font-size: 10px;
+}
+
+.public-package-details {
+  padding: 10px 0;
+  gap: 6px;
+}
+
+.public-package-details p {
+  font-size: 10px;
+}
+
+.public-package-price {
+  font-size: 29px;
+  padding-top: 8px;
+}
+
+/* Tablet */
+
+@media (max-width: 850px) {
+  .public-packages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 550px) {
+  .public-packages-grid {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+  }
+
+  .public-package-card {
+    min-height: 290px;
+  }
+}
+/* Keep package price visible */
+
+.public-package-card {
+  overflow: visible;
+}
+
+.public-package-card-inner {
+  min-height: 235px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.public-package-price {
+  display: block !important;
+  width: 100%;
+  margin-top: auto;
+  padding: 14px 0 5px;
+  color: #6D0F26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 32px !important;
+  font-weight: 600;
+  text-align: left;
+  line-height: 1.2;
+}
+
+.public-package-price span {
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+}
+
+.public-package-price small {
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  color: #887B7B;
+  font-weight: 400;
+}
+
+
+/* ========================================
+   NEXT BUTTON
+======================================== */
+
+.public-packages-next-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 30px auto 0;
+  padding: 10px 25px;
+  border: 1px solid #6d0f26;
+  border-radius: 30px;
+  background: #6d0f26;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.public-next-sparkle {
+  color: #a7c7d9;
+  font-size: 15px;
+  animation: sparkle 1.8s ease-in-out infinite;
+}
+
+.public-packages-next-btn:hover:not(:disabled) {
+  background: #fff;
+  color: #6d0f26;
+}
+
+.public-packages-next-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(0.85) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(25deg);
+  }
+}
+
+/* Remaining steps message */
+
+.public-remaining-steps {
+  margin-top: 15px;
+  color: #888;
+  text-align: center;
+  font-size: 11px;
+}
+
+/* ========================================
+   LOADING / EMPTY STATE
+======================================== */
+
+.public-packages-message {
+  padding: 50px 20px;
+  color: #77716e;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+  .public-packages-list {
+    padding: 50px 6% 70px;
+  }
+
+  .public-packages-grid {
+    gap: 15px;
+  }
+
+  .public-package-card {
+    padding: 18px 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .public-packages-list {
+    padding: 45px 5% 65px;
+  }
+
+  .public-packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .public-booking-progress-labels {
+    font-size: 9px;
+  }
+
+  .public-packages-section-heading h2 {
+    font-size: 30px;
+  }
+}
+/*step 2 css*/
+
+/* ========================================
+   STEP 2 - CUSTOMIZATION
+======================================== */
+
+.public-customization-section {
+  max-width: 1000px;
+  margin: 100px auto 0;
+  padding-top: 35px;
+  border-top: 1px solid #e5dfd7;
+  scroll-margin-top: 35px;
+}
+
+.public-booking-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 0;
+  border: none;
+  background: transparent;
+  color: #77716e;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.public-booking-back-btn:hover {
+  color: #6d0f26;
+}
+
+.public-customization-heading {
+  margin: 10px 0 35px;
+  text-align: center;
+}
+
+.public-customization-heading > span {
+  color: #a7c7d9;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.public-customization-heading h2 {
+  margin: 8px 0;
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 38px;
+  font-weight: 600;
+}
+
+.public-customization-heading p {
+  color: #77716e;
+  font-size: 12px;
+}
+
+.public-customization-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  gap: 40px;
+  align-items: start;
+}
+
+.public-customization-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.public-customization-field label {
+  display: block;
+  margin-bottom: 7px;
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.public-field-description {
+  margin: 0 0 15px;
+  color: #77716e;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.public-field-hint {
+  margin-top: 10px;
+  color: #999;
+  font-size: 10px;
+}
+
+/* Additional hours */
+
+.public-hours-control {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.public-hours-control button {
+  width: 27px;
+  height: 27px;
+  border: 1px solid #d9d2ca;
+  border-radius: 50%;
+  background: #fff;
+  color: #6d0f26;
+  font-size: 17px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.public-hours-control button:hover:not(:disabled) {
+  border-color: #6d0f26;
+  background: #6d0f26;
+  color: #fff;
+}
+
+.public-hours-control button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.public-hours-control span {
+  min-width: 15px;
+  color: #6d0f26;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.public-hours-control small {
+  color: #77716e;
+  font-size: 11px;
+}
+
+/* Inspiration upload */
+
+.public-inspiration-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 120px;
+  padding: 20px;
+  border: 1px dashed #a7c7d9;
+  border-radius: 12px;
+  background: #fff;
+  color: #6d0f26;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.public-inspiration-upload:hover {
+  background: #f1f7fa;
+  border-color: #6d0f26;
+}
+
+.public-inspiration-upload span {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.public-inspiration-upload small {
+  color: #999;
+  font-size: 10px;
+}
+
+.public-uploaded-images {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.public-uploaded-image-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid #e9e2dc;
+  background: #fff;
+  color: #625e5a;
+  font-size: 10px;
+}
+
+.public-uploaded-image-item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.public-uploaded-image-item button {
+  border: none;
+  background: transparent;
+  color: #6d0f26;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+/* Special requests */
+
+.public-special-requests {
+  width: 100%;
+  min-height: 110px;
+  padding: 13px;
+  border: 1px solid #ded8d0;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #625e5a;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+.public-special-requests:focus {
+  border-color: #a7c7d9;
+}
+
+.public-special-requests::placeholder {
+  color: #aaa;
+}
+
+/* Booking summary */
+
+.public-booking-summary {
+  position: sticky;
+  top: 25px;
+  padding: 22px 20px;
+  border: 1px solid #ded8d0;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.public-booking-summary h3 {
+  margin: 0 0 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e9e2dc;
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.public-summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: #77716e;
+  font-size: 10px;
+}
+
+.public-summary-row strong {
+  color: #6d0f26;
+  font-weight: 500;
+  text-align: right;
+}
+
+.public-summary-divider {
+  height: 1px;
+  margin: 18px 0;
+  background: #e9e2dc;
+}
+
+.public-summary-total {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #6d0f26;
+}
+
+.public-summary-total span {
+  font-size: 10px;
+}
+
+.public-summary-total strong {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+}
+
+.public-summary-note {
+  margin: 15px 0 0;
+  color: #999;
+  font-size: 9px;
+  line-height: 1.7;
+}
+
+/* Step 2 navigation */
+
+.public-customization-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid #e5dfd7;
+}
+
+.public-customization-navigation .public-packages-next-btn {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .public-customization-section {
+    margin-top: 70px;
+  }
+
+  .public-customization-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .public-booking-summary {
+    position: static;
+  }
+
+  .public-customization-heading h2 {
+    font-size: 32px;
+  }
+}
+
+.public-booking-progress-bar span {
+  height: 4px;
+  background: #e5dfd7;
+  border-radius: 5px;
+  transition: background 0.45s ease;
+}
+
+.public-booking-progress-bar span.active {
+  background: #6d0f26;
+}
+
+.public-booking-progress-labels span {
+  color: #999;
+  transition: color 0.3s ease;
+}
+
+.public-booking-progress-labels span.current {
+  color: #6d0f26;
+  font-weight: 600;
+}
+
+/* ========================================
+   STEP 3 - EVENT DETAILS
+======================================== */
+
+.public-event-details-section {
+  width: 100%;
+  max-width: 1000px;
+  margin: 100px auto 0;
+  padding: 40px 30px 50px;
+  border-top: 1px solid #e5dfd7;
+  scroll-margin-top: 35px;
+  box-sizing: border-box;
+}
+
+.public-event-details-section * {
+  box-sizing: border-box;
+}
+
+/* Heading */
+
+.public-event-details-section .public-customization-heading {
+  margin: 15px 0 45px;
+  text-align: center;
+}
+
+.public-event-details-section .public-customization-heading > span {
+  color: #a7c7d9;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.public-event-details-section .public-customization-heading h2 {
+  margin: 10px 0;
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.public-event-details-section .public-customization-heading p {
+  color: #77716e;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Form */
+
+.public-event-details-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.public-event-form-section {
+  width: 100%;
+  padding: 25px;
+  border: 1px solid #e9e2dc;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.public-event-form-section h3 {
+  margin: 0 0 8px;
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.public-event-form-section > p {
+  color: #77716e;
+  font-size: 11px;
+}
+
+/* Input Grid */
+
+.public-event-form-grid,
+.public-event-date-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 22px;
+}
+
+.public-event-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.public-event-input-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.public-event-input-group label {
+  color: #6d0f26;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Inputs */
+
+.public-event-details-section .public-event-input-group input,
+.public-event-details-section .public-event-input-group select,
+.public-event-details-section .public-event-input-group textarea {
+  display: block;
+  width: 100%;
+  min-height: 43px;
+  padding: 11px 13px;
+  border: 1px solid #ded8d0;
+  border-radius: 5px;
+  outline: none;
+  background: #fdfbf8;
+  color: #625e5a;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  transition: border-color 0.3s ease,
+              background 0.3s ease;
+}
+
+.public-event-details-section .public-event-input-group input:focus,
+.public-event-details-section .public-event-input-group select:focus,
+.public-event-details-section .public-event-input-group textarea:focus {
+  border-color: #a7c7d9;
+  background: #fff;
+}
+
+.public-event-details-section .public-event-input-group input::placeholder,
+.public-event-details-section .public-event-input-group textarea::placeholder {
+  color: #aaa;
+}
+
+.public-event-details-section .public-event-input-group textarea {
+  min-height: 110px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+/* Event Schedule */
+
+.public-event-date-card {
+  margin-top: 20px;
+  padding: 22px;
+  border: 1px solid #e9e2dc;
+  border-radius: 8px;
+  background: #fdfbf8;
+}
+
+.public-event-date-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e9e2dc;
+}
+
+.public-event-date-card-heading h4 {
+  margin: 0;
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.public-remove-date-btn {
+  padding: 5px 10px;
+  border: none;
+  background: transparent;
+  color: #999;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.public-remove-date-btn:hover {
+  color: #6d0f26;
+}
+
+/* Additional Hours */
+
+.public-event-date-grid .public-hours-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 43px;
+}
+
+.public-event-date-grid .public-hours-control button {
+  width: 27px;
+  height: 27px;
+  border: 1px solid #ded8d0;
+  border-radius: 50%;
+  background: #fff;
+  color: #6d0f26;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.public-event-date-grid .public-hours-control button:hover:not(:disabled) {
+  border-color: #6d0f26;
+  background: #6d0f26;
+  color: #fff;
+}
+
+.public-event-date-grid .public-hours-control button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.public-event-date-grid .public-hours-control span {
+  min-width: 15px;
+  color: #6d0f26;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.public-event-date-grid .public-hours-control small {
+  color: #77716e;
+  font-size: 10px;
+}
+
+/* Add Date */
+
+.public-add-date-btn {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 18px;
+  padding: 10px 16px;
+  border: 1px dashed #a7c7d9;
+  border-radius: 5px;
+  background: transparent;
+  color: #6d0f26;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.public-add-date-btn:hover {
+  border-color: #6d0f26;
+  background: #f1f7fa;
+}
+
+/* Back Button */
+
+.public-event-details-section > .public-booking-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 0;
+  border: none;
+  background: transparent;
+  color: #77716e;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.public-event-details-section > .public-booking-back-btn:hover {
+  color: #6d0f26;
+}
+
+/* Final Submission */
+
+.public-final-booking-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+.public-final-booking-actions p {
+  max-width: 480px;
+  margin: 0;
+  color: #77716e;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.public-submit-booking-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 25px;
+  border: 1px solid #6d0f26;
+  border-radius: 30px;
+  background: #6d0f26;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.public-submit-booking-btn span:last-child {
+  color: #a7c7d9;
+  font-size: 15px;
+}
+
+.public-submit-booking-btn:hover {
+  background: #fff;
+  color: #6d0f26;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+  .public-event-details-section {
+    padding: 30px 10px;
+  }
+
+  .public-event-details-section .public-customization-heading h2 {
+    font-size: 34px;
+  }
+
+  .public-event-form-section {
+    padding: 18px;
+  }
+
+  .public-event-form-grid,
+  .public-event-date-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .public-event-input-group.full-width {
+    grid-column: auto;
+  }
+
+  .public-event-date-card {
+    padding: 15px;
+  }
+}
+
+/* Event details and summary layout */
+
+.public-event-details-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(280px, 0.8fr);
+  gap: 30px;
+  align-items: start;
+}
+
+.public-event-details-form {
+  min-width: 0;
+}
+
+.public-booking-summary {
+  position: sticky;
+  top: 25px;
+  align-self: start;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.public-booking-summary h4 {
+  color: #6d0f26;
+  margin: 20px 0 12px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 20px;
+}
+
+.public-booking-summary .public-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 9px 0;
+}
+
+.public-booking-summary .public-summary-row strong {
+  text-align: right;
+}
+
+.public-booking-summary .public-summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 15px 0;
+  margin-top: 10px;
+  border-top: 1px solid #e5d9d9;
+  color: #6d0f26;
+  font-weight: 700;
+}
+
+.public-booking-summary .public-summary-note {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #887b7b;
+  margin-top: 14px;
+}
+
+.public-customization-navigation {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.public-hours-control button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .public-event-details-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .public-booking-summary {
+    position: static;
+    margin-top: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .public-customization-navigation {
+    justify-content: stretch;
+  }
+
+  .public-customization-navigation .public-packages-next-btn {
+    width: 100%;
+  }
+}
+.public-booking-notice {
+  background: #fff;
+  border: 1px solid #e7dcd6;
+  border-left: 4px solid #6d0f26;
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin-bottom: 35px;
+}
+
+.public-booking-notice h3 {
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  margin: 0 0 12px;
+}
+
+.public-booking-notice p {
+  color: #756b68;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 7px 0;
+}
+
+.public-booking-notice a {
+  color: #6d0f26;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.public-booking-notice {
+  background: #fff;
+  border: 1px solid #e7dcd6;
+  border-left: 4px solid #6d0f26;
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin-bottom: 35px;
+}
+
+[dir="rtl"] .public-booking-notice {
+  border-left: 1px solid #e7dcd6;
+  border-right: 4px solid #6d0f26;
+  text-align: right;
+}
+
+.public-booking-notice h3 {
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  margin: 0 0 12px;
+}
+
+.public-booking-notice p {
+  color: #756b68;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 7px 0;
+}
+
+.public-booking-notice a {
+  color: #6d0f26;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+

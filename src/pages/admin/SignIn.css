@@ -1,0 +1,244 @@
+
+.admin-signin-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 40px 20px;
+  background: #f9f6f1;
+  font-family: "Montserrat", sans-serif;
+  color: #6d0f26;
+}
+
+.signin-container {
+  width: 100%;
+  max-width: 440px;
+  position: relative;
+  z-index: 1;
+}
+
+.signin-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.signin-logo {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #6d0f26;
+  border-radius: 50%;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+}
+
+.signin-brand h1 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.signin-brand span {
+  display: block;
+  margin-top: 4px;
+  color: #a59a94;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.signin-card {
+  padding: 42px;
+  border: 1px solid #e9dfd8;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 15px 45px rgba(54, 35, 30, 0.045);
+}
+
+.signin-eyebrow {
+  color: #a7c7d9;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+
+.signin-heading h2 {
+  margin: 15px 0 10px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 37px;
+  font-weight: 500;
+}
+
+.signin-heading p {
+  margin: 0 0 32px;
+  color: #88807b;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.signin-field {
+  margin-bottom: 22px;
+}
+
+.signin-field label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.signin-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 15px;
+  border: 1px solid #e8dfd9;
+  background: #fdfbf9;
+  color: #a7c7d9;
+  transition: border-color 0.25s ease;
+}
+
+.signin-input-wrapper:focus-within {
+  border-color: #6d0f26;
+}
+
+.signin-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #6d0f26;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+}
+
+.signin-input-wrapper input::placeholder {
+  color: #b5aaa3;
+}
+
+.password-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border: none;
+  background: transparent;
+  color: #a59a94;
+  cursor: pointer;
+}
+
+.signin-submit {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 10px;
+  border: 1px solid #6d0f26;
+  background: #6d0f26;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signin-submit:hover:not(:disabled) {
+  background: #fff;
+  color: #6d0f26;
+}
+
+.signin-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.signin-error {
+  margin-bottom: 22px;
+  padding: 12px 15px;
+  border: 1px solid #e8caca;
+  background: #fff7f6;
+  color: #a52a35;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.signin-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid #eee8e3;
+}
+
+.signin-footer span {
+  color: #a7c7d9;
+}
+
+.signin-footer p {
+  margin: 0;
+  color: #a59a94;
+  font-size: 10px;
+}
+
+.signin-copyright {
+  margin-top: 28px;
+  color: #aaa09a;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.signin-decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.signin-decoration span {
+  position: absolute;
+  color: #a7c7d9;
+  opacity: 0.5;
+}
+
+.signin-decoration span:nth-child(1) {
+  top: 17%;
+  left: 12%;
+  font-size: 32px;
+}
+
+.signin-decoration span:nth-child(2) {
+  top: 70%;
+  right: 13%;
+  font-size: 25px;
+}
+
+.signin-decoration span:nth-child(3) {
+  bottom: 12%;
+  left: 20%;
+  font-size: 18px;
+}
+
+@media (max-width: 500px) {
+  .signin-card {
+    padding: 30px 23px;
+  }
+
+  .signin-heading h2 {
+    font-size: 32px;
+  }
+
+  .signin-brand h1 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,275 @@
+
+.brand-toast {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  width: min(440px, calc(100vw - 32px));
+  box-sizing: border-box;
+
+  background: #F9F6F1;
+  border: 1px solid #E8D9DD;
+  border-left: 5px solid #6D0F26;
+  border-radius: 20px;
+
+  padding: 20px 24px 15px;
+
+  box-shadow: 0 14px 40px rgba(109, 15, 38, 0.16);
+
+  color: #6D0F26;
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.brand-toast.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  animation: toast-pop 0.45s ease;
+}
+
+.brand-toast.hide {
+  opacity: 0;
+  transform: translateY(-15px) scale(0.96);
+}
+
+/* Entrance animation */
+@keyframes toast-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px) scale(0.94);
+  }
+
+  70% {
+    transform: translateY(3px) scale(1.01);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Brand heading */
+.brand-toast-top {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+.brand-toast-name {
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #6D0F26;
+}
+
+.brand-toast-star {
+  color: #A7C7D9;
+  font-size: 19px;
+}
+
+/* Main message */
+.brand-toast-main {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand-toast-icon {
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #6D0F26;
+  color: #FFFFFF;
+
+  box-shadow: 0 5px 12px rgba(109, 15, 38, 0.2);
+}
+
+.brand-toast-icon span {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.brand-toast-text h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.1;
+
+  margin: 0 0 7px;
+  color: #6D0F26;
+}
+
+.brand-toast-text p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  line-height: 1.6;
+
+  margin: 0;
+  color: #8A7379;
+}
+
+/* Bottom signature */
+.brand-toast-bottom {
+  position: relative;
+  z-index: 2;
+
+  margin-top: 19px;
+  padding-top: 11px;
+
+  border-top: 1px solid #E8D9DD;
+
+  text-align: center;
+
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 15px;
+  color: #6D0F26;
+}
+
+/* Decorative sprinkles */
+.toast-sprinkles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.sprinkle {
+  position: absolute;
+  display: block;
+  line-height: 1;
+  animation: sprinkle-float 3s ease-in-out infinite;
+}
+
+.s1 {
+  top: 13%;
+  left: 5%;
+  color: #A7C7D9;
+  font-size: 19px;
+}
+
+.s2 {
+  top: 12%;
+  right: 9%;
+  color: #D9A6A6;
+  font-size: 17px;
+  animation-delay: 0.4s;
+}
+
+.s3 {
+  top: 44%;
+  right: 5%;
+  color: #C9A66B;
+  font-size: 22px;
+  animation-delay: 0.8s;
+}
+
+.s4 {
+  bottom: 16%;
+  left: 8%;
+  color: #D9A6A6;
+  font-size: 12px;
+  transform: rotate(-15deg);
+}
+
+.s5 {
+  bottom: 12%;
+  right: 12%;
+  color: #A7C7D9;
+  font-size: 16px;
+  animation-delay: 1s;
+}
+
+.s6 {
+  top: 30%;
+  left: 15%;
+  color: #C9A66B;
+  font-size: 25px;
+}
+
+.s7 {
+  bottom: 37%;
+  right: 14%;
+  color: #D9A6A6;
+  font-size: 15px;
+  animation-delay: 0.6s;
+}
+
+.s8 {
+  bottom: 8%;
+  left: 35%;
+  color: #A7C7D9;
+  font-size: 13px;
+}
+
+.s9 {
+  top: 65%;
+  left: 4%;
+  color: #C9A66B;
+  font-size: 20px;
+}
+
+.s10 {
+  top: 8%;
+  left: 47%;
+  color: #D9A6A6;
+  font-size: 12px;
+  animation-delay: 1.2s;
+}
+
+@keyframes sprinkle-float {
+  0%, 100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -5px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .brand-toast {
+    padding: 18px 17px 14px;
+  }
+
+  .brand-toast-text h3 {
+    font-size: 22px;
+  }
+
+  .brand-toast-main {
+    gap: 12px;
+  }
+
+  .brand-toast-icon {
+    width: 43px;
+    height: 43px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-toast,
+  .sprinkle {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+

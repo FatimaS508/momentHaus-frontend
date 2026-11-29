@@ -1,0 +1,236 @@
+
+.public-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: #f9f6f1;
+  border-bottom: 1px solid #e8dce0;
+  transition: box-shadow 0.3s ease;
+}
+
+.public-navbar-inner {
+  max-width: 1500px;
+  min-height: 92px;
+  margin: 0 auto;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+/* Brand */
+
+.public-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #6d0f26;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.public-brand-logo {
+  position: relative;
+  width: 49px;
+  height: 49px;
+  border: 1px solid #6d0f26;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.public-brand-logo span {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 21px;
+}
+
+.public-brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.public-brand-name {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.public-brand-tagline {
+  font-family: "Montserrat", sans-serif;
+  font-size: 7px;
+  letter-spacing: 2.2px;
+  color: #a18d93;
+}
+
+/* Navigation */
+
+.public-nav {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.public-nav-link {
+  position: relative;
+  padding: 10px 0;
+  color: #806b73;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.public-nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #6d0f26;
+  transition: width 0.25s ease;
+}
+
+.public-nav-link:hover,
+.public-nav-link.active {
+  color: #6d0f26;
+}
+
+.public-nav-link:hover::after,
+.public-nav-link.active::after {
+  width: 100%;
+}
+
+/* Booking Link */
+
+.public-booking-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 17px;
+  border: 1px solid #6d0f26;
+  color: #6d0f26;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+}
+
+.public-booking-link:hover {
+  background: #6d0f26;
+  color: #fff;
+}
+
+.public-navbar-decoration {
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(
+    to right,
+    #6d0f26 0%,
+    #6d0f26 30%,
+    #a7c7d9 30%,
+    #a7c7d9 55%,
+    transparent 55%
+  );
+  opacity: 0.55;
+}
+
+/* Mobile */
+
+.public-menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #6d0f26;
+  cursor: pointer;
+}
+
+@media (max-width: 850px) {
+  .public-navbar-inner {
+    min-height: 76px;
+    padding: 0 22px;
+  }
+
+  .public-menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .public-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 15px 25px 25px;
+    background: #f9f6f1;
+    border-bottom: 1px solid #e8dce0;
+    box-shadow: 0 12px 25px rgba(109, 15, 38, 0.08);
+  }
+
+  .public-nav.open {
+    display: flex;
+  }
+
+  .public-nav-link {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee4e6;
+  }
+
+  .public-nav-link::after {
+    display: none;
+  }
+
+  .public-booking-link {
+    justify-content: center;
+    margin-top: 18px;
+  }
+}
+
+@media (max-width: 450px) {
+  .public-brand-name {
+    font-size: 23px;
+  }
+
+  .public-brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+}
+.language-switcher {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 11px;
+}
+
+.language-switcher button {
+  border: none;
+  background: transparent;
+  color: #77716e;
+  cursor: pointer;
+  font-family: "Montserrat", sans-serif;
+}
+
+.language-switcher button.active {
+  color: #6d0f26;
+  font-weight: 700;
+}
+.public-brand-logo img {
+ width: 200%;
+  height: 200%;
+  max-width: none;
+  object-fit: contain;
+}

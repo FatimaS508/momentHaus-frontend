@@ -1,0 +1,516 @@
+
+.thank-you-page {
+  width: 100%;
+  min-height: 80vh;
+  box-sizing: border-box;
+  padding: 55px 5%;
+  background: #F9F6F1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Main card */
+.thank-you-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border: 1px solid #E8D9DD;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(109, 15, 38, 0.06);
+  overflow: hidden;
+}
+
+.thank-you-content {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 55px clamp(24px, 7%, 100px);
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Sprinkles */
+.thankyou-sprinkles {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.ts {
+  position: absolute;
+  animation: float-sprinkle 3s ease-in-out infinite;
+}
+
+.ts1 {
+  top: 9%;
+  left: 7%;
+  color: #A7C7D9;
+  font-size: 25px;
+}
+
+.ts2 {
+  top: 17%;
+  right: 8%;
+  color: #D9A6A6;
+  font-size: 23px;
+  animation-delay: 0.5s;
+}
+
+.ts3 {
+  top: 40%;
+  left: 4%;
+  color: #C9A66B;
+  font-size: 26px;
+  animation-delay: 1s;
+}
+
+.ts4 {
+  top: 57%;
+  right: 5%;
+  color: #D9A6A6;
+  font-size: 17px;
+}
+
+.ts5 {
+  bottom: 14%;
+  left: 11%;
+  color: #A7C7D9;
+  font-size: 22px;
+  animation-delay: 0.8s;
+}
+
+.ts6 {
+  top: 26%;
+  left: 17%;
+  color: #C9A66B;
+  font-size: 28px;
+}
+
+.ts7 {
+  bottom: 22%;
+  right: 12%;
+  color: #A7C7D9;
+  font-size: 24px;
+  animation-delay: 1.2s;
+}
+
+.ts8 {
+  bottom: 8%;
+  right: 28%;
+  color: #D9A6A6;
+  font-size: 20px;
+}
+
+@keyframes float-sprinkle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+/* Camera icon */
+.thankyou-icon {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 20px;
+}
+
+.thankyou-icon-circle {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #F9EDEF;
+  color: #6D0F26;
+  border: 1px solid #E8D9DD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thankyou-icon-sparkle {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #A7C7D9;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Brand */
+.thankyou-brand {
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #A88A91;
+  margin: 0 0 15px;
+}
+
+/* Main heading */
+.thank-you-content h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(35px, 4.5vw, 56px);
+  font-weight: 600;
+  line-height: 1.1;
+  color: #6D0F26;
+  margin: 0 auto 15px;
+}
+
+.thank-you-content h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(22px, 2.5vw, 29px);
+  font-weight: 500;
+  color: #6D0F26;
+  margin: 0 0 25px;
+}
+
+.thank-you-message {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  line-height: 2;
+  color: #806F73;
+}
+
+/* Booking reference */
+.thankyou-reference {
+  width: min(100%, 550px);
+  box-sizing: border-box;
+  margin: 30px auto;
+  padding: 17px 22px;
+  background: #F9F6F1;
+  border: 1px dashed #D9BFC5;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.thankyou-reference span {
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #A88A91;
+}
+
+.thankyou-reference strong {
+  color: #6D0F26;
+  font-family: "Montserrat", sans-serif;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+/* Contact link */
+.thank-you-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 5px auto 30px;
+  text-decoration: none;
+  color: #806F73;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  transition: color 0.2s ease;
+}
+
+.thank-you-contact svg,
+.thank-you-contact strong {
+  color: #6D0F26;
+}
+
+.thank-you-contact:hover {
+  color: #6D0F26;
+}
+
+/* Order review */
+
+.order-review {
+  width: 100%;
+  max-width: 850px;
+  margin: 35px auto;
+  background: #FFFFFF;
+  border: 1px solid #E8D9DD;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.order-review-heading {
+  width: 100%;
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #FFFFFF;
+  border: none;
+  cursor: pointer;
+
+  color: #6D0F26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.order-review-heading svg {
+  transition: transform 0.25s ease;
+}
+
+.order-review-heading:hover {
+  background: #FCFAF8;
+}
+
+.order-review-content {
+  padding: 5px 25px 20px;
+  border-top: 1px solid #EDE5E2;
+}
+
+.thankyou-order-review {
+  width: 100%;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 17px 0;
+  border-bottom: 1px solid #F0EAE7;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+}
+
+.summary-row span {
+  color: #927F80;
+}
+
+.summary-row strong {
+  color: #45383A;
+  font-weight: 500;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+
+  margin-top: 18px;
+  padding: 22px 20px;
+
+  
+  border-radius: 8px;
+  border-top: 1px solid #E8D9DD;
+
+  font-family: "Montserrat", sans-serif;
+}
+
+.summary-total span {
+  color: #6D0F26;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.summary-total strong {
+  display: block !important;
+  color: #6D0F26 !important;
+  font-family: "Cormorant Garamond", serif !important;
+  font-size: 25px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  white-space: nowrap;
+}
+@media (max-width: 500px) {
+  .summary-total {
+    padding: 18px 14px;
+  }
+
+  .summary-total span {
+    font-size: 12px;
+  }
+
+  .summary-total strong {
+    font-size: 25px;
+  }
+}
+
+.review-unavailable {
+  color: #927F80;
+  font-size: 13px;
+}
+
+@media (max-width: 500px) {
+  .order-review-heading {
+    padding: 17px;
+    font-size: 22px;
+  }
+
+  .order-review-content {
+    padding: 5px 17px 18px;
+  }
+
+  .summary-row {
+    font-size: 11px;
+    gap: 12px;
+  }
+
+  .summary-total {
+    font-size: 12px;
+  }
+}
+
+
+.thankyou-order-review {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 35px;
+}
+
+.thankyou-order-review p {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 0;
+  padding: 13px 0;
+  border-bottom: 1px solid #F0E8E8;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  color: #806F73;
+  overflow-wrap: anywhere;
+}
+
+.thankyou-order-review strong {
+  color: #6D0F26;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.thankyou-order-review .review-total {
+  grid-column: 1 / -1;
+  border-bottom: none;
+}
+
+.review-unavailable {
+  color: #806F73;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+}
+
+/* Homepage button */
+.thank-you-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 14px 25px;
+  border: 1px solid #6D0F26;
+  background: #6D0F26;
+  color: #FFFFFF;
+  border-radius: 5px;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.thank-you-home:hover {
+  background: transparent;
+  color: #6D0F26;
+}
+
+.thankyou-footer {
+  margin: 25px 0 0;
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 16px;
+  color: #A88A91;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .thank-you-page {
+    padding: 25px 4%;
+  }
+
+  .thank-you-content {
+    padding: 40px 20px;
+  }
+
+  .thank-you-content h1 {
+    font-size: 37px;
+  }
+
+  .thank-you-message {
+    font-size: 12px;
+  }
+
+  .order-review {
+    width: 100%;
+  }
+
+  .thankyou-order-review {
+    grid-template-columns: 1fr;
+  }
+
+  .thankyou-order-review .review-total {
+    grid-column: auto;
+  }
+
+  .thankyou-reference strong {
+    font-size: 14px;
+  }
+
+  .ts3,
+  .ts6 {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .thank-you-content h1 {
+    font-size: 32px;
+  }
+
+  .thank-you-content h2 {
+    font-size: 21px;
+  }
+
+  .thank-you-contact {
+    flex-wrap: wrap;
+  }
+
+  .order-review-heading {
+    padding: 16px;
+  }
+
+  .order-review-content {
+    padding: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ts {
+    animation: none;
+  }
+}
+

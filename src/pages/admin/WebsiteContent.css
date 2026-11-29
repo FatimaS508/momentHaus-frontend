@@ -1,0 +1,334 @@
+
+.website-content-page {
+  padding: 34px;
+  color: #35151e;
+  font-family: "Montserrat", sans-serif;
+}
+
+.website-content-header {
+  margin-bottom: 27px;
+}
+
+.website-content-eyebrow {
+  display: block;
+  color: #9b7882;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 9px;
+}
+
+.website-content-header h1 {
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 42px;
+  margin: 0;
+}
+
+.website-content-header p {
+  color: #927d83;
+  font-size: 13px;
+  margin: 5px 0 0;
+}
+
+.website-content-intro {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f2f7f9;
+  border: 1px solid #dce9ee;
+  border-radius: 7px;
+  padding: 18px 22px;
+  margin-bottom: 25px;
+}
+
+.website-content-intro > span {
+  color: #6d0f26;
+  font-size: 28px;
+}
+
+.website-content-intro strong {
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 21px;
+}
+
+.website-content-intro p {
+  color: #7f8990;
+  font-size: 10px;
+  margin: 3px 0 0;
+}
+
+.website-content-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.website-content-section {
+  background: #fff;
+  border: 1px solid #eee4e6;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.website-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  padding: 21px 23px;
+  background: #fff;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.website-section-heading:hover,
+.website-section-heading.expanded {
+  background: #fcf8f9;
+}
+
+.website-section-number {
+  color: #a7c7d9;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 26px;
+}
+
+.website-section-title {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.website-section-title strong {
+  color: #6d0f26;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.website-section-title small {
+  color: #a18d93;
+  font-size: 10px;
+}
+
+.website-section-chevron {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #eadfe2;
+  border-radius: 50%;
+  color: #6d0f26;
+  font-size: 20px;
+}
+
+.website-section-body {
+  padding: 25px;
+  border-top: 1px solid #f0e8ea;
+}
+
+.website-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.website-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #5b3943;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.website-full-field {
+  grid-column: 1 / -1;
+}
+
+.website-form-field input,
+.website-form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #e7dce0;
+  border-radius: 4px;
+  padding: 12px;
+  outline: none;
+  color: #35151e;
+  background: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.website-form-field input:focus,
+.website-form-field textarea:focus {
+  border-color: #a7c7d9;
+  box-shadow: 0 0 0 2px rgba(167, 199, 217, 0.18);
+}
+
+.website-form-field textarea {
+  resize: vertical;
+  min-height: 95px;
+  line-height: 1.7;
+}
+
+.website-image-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.website-image-field > label:first-child {
+  color: #5b3943;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.website-image-preview {
+  width: 100%;
+  max-width: 280px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #faf7f8;
+  border: 1px solid #eee4e6;
+  border-radius: 6px;
+}
+
+.website-image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.website-image-placeholder {
+  width: 280px;
+  max-width: 100%;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #faf7f8;
+  border: 1px dashed #ddcbd1;
+  border-radius: 6px;
+}
+
+.website-image-placeholder span {
+  color: #a7c7d9;
+  font-size: 30px;
+}
+
+.website-image-placeholder p {
+  color: #a18d93;
+  font-size: 10px;
+}
+
+.website-upload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #6d0f26;
+  color: #fff;
+  border-radius: 4px;
+  padding: 11px 15px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.website-upload-btn:hover {
+  background: #50101f;
+}
+
+.website-upload-btn span {
+  font-size: 15px;
+}
+
+.website-image-field small {
+  color: #a18d93;
+  font-size: 9px;
+}
+
+.website-field-note {
+  color: #927d83;
+  font-size: 10px;
+  margin-top: 15px;
+}
+
+.website-section-save {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid #f0e8ea;
+}
+
+.website-section-save button {
+  background: #6d0f26;
+  border: 1px solid #6d0f26;
+  border-radius: 4px;
+  padding: 12px 23px;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.website-section-save button:hover {
+  background: #50101f;
+}
+
+.website-section-save button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.website-content-loading {
+  padding: 60px 30px;
+  color: #927d83;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .website-content-page {
+    padding: 20px 15px;
+  }
+
+  .website-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .website-full-field {
+    grid-column: auto;
+  }
+
+  .website-section-body {
+    padding: 18px;
+  }
+
+  .website-section-heading {
+    padding: 17px;
+    gap: 12px;
+  }
+
+  .website-section-title strong {
+    font-size: 20px;
+  }
+}
